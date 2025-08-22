@@ -1,0 +1,48 @@
+body {
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.carousel-inner img{
+    height: 300px;
+    width: 100rem;
+}
+
+
+
+img.slide {
+    margin-top: 20px;
+}
+
+.dark {
+    color: black;
+}
+
+.text-center {
+    margin-top: 30px;
+}
+
+.container-fluid {
+    display: flex;
+    gap: 130px;
+    margin-top: 60px;
+}
+
+.pro {
+    margin-left: 50px;
+    color: black;
+}
+
+.your {
+    color: rgb(176, 176, 80);
+}
+
+.text{
+    font-size: larger;
+}
+.carousel-inner h2{
+    font-family: "Barriecito", Arial, Helvetica, sans-serif;
+}
+
+
+
